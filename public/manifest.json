@@ -1,0 +1,22 @@
+{
+  "name": "منصة الاختبارات - مدرسة طيبة المدائن الشرعية",
+  "short_name": "طيبة المدائن",
+  "description": "منصة الاختبارات التفاعلية ومكتبة القراءة والاستماع - مدرسة طيبة المدائن الشرعية التعليمية الخاصة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F0",
+  "theme_color": "#0D4A2E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
